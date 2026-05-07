@@ -1,0 +1,424 @@
+*
+{
+    margin: 0;
+    font-family: sans-serif;
+}
+.hesder
+{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-around;
+}
+.headerP
+{
+    display: flex;
+    gap: 40px;
+}
+.button1
+{
+    padding: 7px;
+    background-color: rgba(245, 51, 63, 1);
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.button2
+{
+    width: 150px;
+    padding: 7px;
+    background-color: rgba(245, 51, 63, 1);
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.divxat
+{
+    border-bottom: 2px solid gray ;
+}
+.menu
+{
+    display: none;
+}
+.imgbod
+{
+    width: 100%;
+    height: 600px;
+    background-image: url("./imges/Ресурс 1 1.png");
+    background-repeat: no-repeat;
+    background-size:cover ;
+}
+.h1Boost
+{
+    width: 500px;
+    font-size: 50px;
+}
+.divtext
+{
+    display: flex;
+    flex-direction: column;
+    /* width: 150px; */
+    gap: 30px;
+    position: relative;
+    top: 140px;
+    margin-left: 100px;
+    /* justify-content: space-around; */
+}
+.imgserdse
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+.imgbod2
+{
+    width: 100%;
+    height: 500px;
+    background-image: url("./imges/Ресурс 1 1 (1).png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-top: 50px;
+}
+.siyoh
+{
+    width: 800px;
+    height: 300px;
+    background-color: black;
+    /* background-color: rgb(gray, black,gray); */
+    border-radius: 20px;
+    margin: auto;
+    position: relative;
+    top: 100px;
+    /* padding-top: 100px; */
+}
+.h1We
+{
+    width: 270px;
+    color: white;
+    /* padding: 20px; */
+}
+.tochka
+{
+    display: flex;
+    gap: 10px;
+    color: white;
+}
+.divTochka
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    /* justify-content: space-around; */
+}
+.divsiyohText
+{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    align-items: center;
+}
+.reklamatel
+{
+    width: 500px;
+}
+.Presult
+{
+
+}
+.button3
+{
+    color: rgba(245, 51, 63, 1);
+    border: 1px solid rgba(245, 51, 63, 1);
+    background-color: white;
+    padding: 5px;
+    border-radius: 3px;
+    width: 150px;
+}
+.chap-rost
+{
+    width: 100px;
+}
+.divserdse-p-buton-img
+{
+    display: flex;
+    flex-direction: column;
+    /* width: 150px; */
+    row-gap: 20px;
+    /* justify-content: space-around; */
+
+}
+.serdsee
+{
+    width: 200px;
+}
+.div-tel-Text
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+.imgbod3
+{
+    width: 100%;
+    height: 500px;
+    background-image: url("./imges/Ресурс 1 1 (1).png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-top: 50px;
+}
+.siyoh2
+{
+    width: 800px;
+    height: 300px;
+    background-color: black;
+    border-radius: 20px;
+    margin: auto;
+    margin-top: 60px;
+    position: relative;
+    top: 100px;
+}
+.brown
+{
+    color: white;
+    width: 400px;
+}
+.tochka2
+{
+    width: 20px;
+}
+.divTochka2
+{
+    display: flex;
+    gap: 10px;
+}
+.div-tochka-p
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.div-text-tochka2
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+.safed
+{
+    width: 300px;
+    height: 100px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0px 0px 10px gray;
+}
+.duxtaro
+{
+    width: 500px;
+}
+.div-vector
+{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    align-items: center;
+}
+.div-row
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+}
+.div-siyoh
+{
+    width: 800px;
+    height: 300px;
+    background-color: black;
+    border-radius: 20px;
+    margin: auto;
+}
+.p-our
+{
+    width: 350px;
+    color: white;
+}
+.inp-1
+{
+    width: 250px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+.div-glavni
+{
+    display: flex;
+    align-items: center;
+    /* padding: 10px; */
+    justify-content: space-around
+    ;
+}
+.div-row-gap
+{
+    display: flex;
+    flex-direction: column;
+    row-gap: 17px;
+}
+.footer
+{
+    width: 100%;
+    height: 100px;
+    background-color: rgba(33, 33, 33, 1);
+    margin-top: 50px;
+}
+.div-footer
+{
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-around;
+    /* margin-top: 50px;/ */
+    padding-top: 30px;
+}
+.finish-p
+{
+    display: flex;
+    gap: 30px;
+}
+@media (max-width:510px) {
+.serdse
+{
+    display: none;
+}
+.div-footer
+{
+    display: flex;
+    flex-wrap: wrap;
+    color: white;
+    row-gap: 30px;
+}
+.footer
+{
+    width: 100%;
+    height: 200px;
+
+}
+.finish-p
+{
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+}
+.div-glavni
+{
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+    /* align-items: center; */
+    padding: 20px;
+    /* justify-content: space-around; */
+}
+.div-vector
+{
+    flex-wrap: wrap;
+    row-gap: 30px;
+}
+.div-siyoh
+{
+    width: 100%;
+    height: 415px;
+    background-color: black;
+    border-radius: 20px;
+    margin: auto;
+}
+.duxtaro
+{
+    width: 300px;
+}
+.siyoh2
+{
+    width: 100%;
+    height: 400px;
+}
+.div-text-tochka2
+{
+    flex-wrap: wrap;
+    row-gap: 30px;
+}
+.brown
+{
+    position: relative;
+    right: 20px;
+    font-size: 30px;
+}
+.div-tochka-p
+{
+    position: relative;
+    right: 100px;
+}
+.div-tel-Text
+{
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+}
+.reklamatel
+{
+    width: 300px;
+    /* margin: auto; */
+}
+.siyoh
+{
+    width: 100%;
+    height: 400px;
+}
+.divsiyohText
+{
+    flex-wrap: wrap;
+    row-gap: 40px;
+}
+.h1We
+{
+    padding-top: 20px;
+}
+.widz
+{
+    width: 100px;
+}
+.imgserdse
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    /* width: 10px; */
+}    
+.h1Boost
+{
+    font-size: 40px;
+}
+.divtext
+{
+    position: relative;
+    right: 70px;
+}
+.button1
+{
+    display: none;
+}    
+.headerP
+{
+    display: none;
+}
+.menu
+{
+    display: block;
+}
+.divmedia
+{
+    display: flex;
+    gap: 150px;
+    align-items: center;
+    /* justify-content: space-evenly; */
+}
+}
